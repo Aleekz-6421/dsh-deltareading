@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Delta Reading helper",
+    "description": "Adds the dsh-deltareading skill for the 灯塔阅读 (Delta Reading) student site. It scans pending tasks and reports how many tasks and articles remain; after consent it batch-completes the rest: reading gate and idle prompt, 完成阅读, click-to-choose matching quizzes and submission where required, plus overdue read-only tasks. Requires computer-use tools and an existing login; does not bypass reading-time checks or fabricate progress.",
+    "detail": "docs/DETAIL.md"
+  }
+}

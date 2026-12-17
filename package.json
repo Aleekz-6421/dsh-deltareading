@@ -1,0 +1,62 @@
+{
+  "name": "dsh-deltareading",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A DSH skill bundle for 灯塔阅读 (Delta Reading) student tasks: scan pending tasks and articles, batch-complete reading and matching quizzes with consent, and verify completion.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./docs/DETAIL.md": "./docs/DETAIL.md",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deltareading",
+    "english-reading",
+    "course-tasks",
+    "task-scan",
+    "automation"
+  ],
+  "license": "MIT",
+  "author": "Aleekz-6421",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aleekz-6421/dsh-deltareading.git"
+  },
+  "homepage": "https://github.com/Aleekz-6421/dsh-deltareading#readme",
+  "bugs": {
+    "url": "https://github.com/Aleekz-6421/dsh-deltareading/issues"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "LICENSE",
+    "icon.svg",
+    "assets",
+    "docs",
+    "tests"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.3"
+  }
+}
